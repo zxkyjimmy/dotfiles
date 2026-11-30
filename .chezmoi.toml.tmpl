@@ -1,0 +1,14 @@
+{{- $name := "" -}}
+{{- $email := "" -}}
+
+{{- if has .chezmoi.username (list "jimmy" "zxkyjimmy") -}}
+    {{- $name = "Yen-Chi Chen" -}}
+    {{- $email = "zxkyjimmy@gmail.com" -}}
+{{- else -}}
+    {{- $name = promptStringOnce . "name" "Git user name" -}}
+    {{- $email = promptStringOnce . "email" "Git user email" -}}
+{{- end -}}
+
+[data]
+    name = {{ $name | quote }}
+    email = {{ $email | quote }}

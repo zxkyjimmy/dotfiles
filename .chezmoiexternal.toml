@@ -1,0 +1,15 @@
+[".config/nvim"]
+    type = "git-repo"
+    url = "https://github.com/zxkyjimmy/nvim.git"
+    refreshPeriod = "24h"
+    pull.args = ["--ff-only"]
+[".local/share/tmux/oh-my-tmux"]
+    type = "git-repo"
+    url = "https://github.com/gpakosz/.tmux.git"
+    refreshPeriod = "168h"
+    clone.args = ["--single-branch"]
+    pull.args = ["--ff-only"]
+[".local/share/zsh/site-functions/_rustc"]
+    type = "file"
+    url = "https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/plugins/rust/_rustc"
+    refreshPeriod = "168h"
