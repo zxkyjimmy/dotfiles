@@ -1,18 +1,9 @@
 # Python path
-# export PATH=$PATH:$(brew --prefix python)/bin
-export PATH=$PATH:$(brew --prefix python)/libexec/bin
-
-# >>> conda initialize >>>
-# !! Contents within this block are managed by 'conda init' !!
-__conda_setup="$('/opt/homebrew/Caskroom/miniconda/base/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
-if [ $? -eq 0 ]; then
-    eval "$__conda_setup"
-else
-    if [ -f "/opt/homebrew/Caskroom/miniconda/base/etc/profile.d/conda.sh" ]; then
-        . "/opt/homebrew/Caskroom/miniconda/base/etc/profile.d/conda.sh"
-    else
-        export PATH="/opt/homebrew/Caskroom/miniconda/base/bin:$PATH"
-    fi
+if [[ -n "$HOMEBREW_PREFIX" ]]; then
+  path+=("$HOMEBREW_PREFIX/opt/python/libexec/bin")
 fi
-unset __conda_setup
-# <<< conda initialize <<<
+
+# Conda
+if [[ -r "${HOMEBREW_PREFIX:-/opt/homebrew}/Caskroom/miniconda/base/etc/profile.d/conda.sh" ]]; then
+  source "${HOMEBREW_PREFIX:-/opt/homebrew}/Caskroom/miniconda/base/etc/profile.d/conda.sh"
+fi

@@ -90,7 +90,7 @@ ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets)
 #ZSH_HIGHLIGHT_STYLES[comment]='fg=242'
 
 # Environment
-export LC_ALL=en_US.UTF-8
+export LANG=${LANG:-en_US.UTF-8}
 path=("$HOME/.cargo/bin" "$HOME/.local/bin" $path)
 
 # Completion
@@ -100,7 +100,8 @@ zstyle ':zim:completion' dumpfile \
 zstyle ':completion::complete:*' cache-path \
   "${XDG_CACHE_HOME:-$HOME/.cache}/zsh/zcompcache"
 
-# HISTFILE="$XDG_STATE_HOME/zsh/history"
+# Refresh generated completions
+source "${ZDOTDIR:-$HOME}/.completions.zsh"
 
 # ------------------
 # Initialize modules
@@ -163,14 +164,3 @@ alias glg='git log --stat'
 
 # Others
 ZLE_RPROMPT_INDENT=0 # keep prompt left fit
-
-# uv completion
-if (( $+commands[uv] )); then
-  eval "$(uv generate-shell-completion zsh)"
-  eval "$(uvx --generate-shell-completion zsh)"
-fi
-
-# mise activate
-if (( $+commands[mise] )); then
-  eval "$(mise activate zsh)"
-fi
