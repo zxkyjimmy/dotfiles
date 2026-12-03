@@ -155,6 +155,9 @@ source "${ZDOTDIR:-${HOME}}/.$(uname).zsh"
 
 # Aliases
 if (( ${+commands[nvim]} )) alias vim=nvim
+if (( ${+commands[eza]} )); then
+  alias eza='eza -g --git --icons=auto --group-directories-first'
+fi
 alias gco='git checkout'
 alias gcl='git clone --recurse-submodules'
 alias gl='git pull'
