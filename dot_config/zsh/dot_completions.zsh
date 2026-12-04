@@ -38,3 +38,4 @@ _refresh_completion rustup completions zsh
 _refresh_completion herdr completion zsh
 _refresh_completion mise completion zsh
 _refresh_completion codex completion zsh
+_refresh_completion rex completion zsh
