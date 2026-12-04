@@ -1,9 +1,11 @@
 [interactive]
-    diffFilter = delta --color-only
+	diffFilter = delta --color-only
 
 [delta]
-    navigate = true
-    dark = true
+	navigate = true
+	side-by-side = true
+	line-numbers = true
+	dark = true
 
 [merge]
-    conflictStyle = zdiff3
+	conflictStyle = zdiff3
