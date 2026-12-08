@@ -1,7 +1,18 @@
--- Global shortcuts
+-- ============================================================================
+-- Keybindings
+-- ============================================================================
+
+-- Global
 rex.bind("ctrl+cmd+t", "client.visibility.toggle")
 
+-- Remote hosts
+rex.bind("ctrl+cmd+c", "client.host.connect")
+rex.bind("ctrl+cmd+x", "client.host.disconnect")
+
+-- ============================================================================
 -- Preferences
+-- ============================================================================
+
 rex.action {
   name = "initialize_preferences",
   title = "Initialize Preferences",
