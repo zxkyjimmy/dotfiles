@@ -22,6 +22,11 @@ WORDCHARS=${WORDCHARS//[\/]}
 # Module configuration
 # --------------------
 
+# Use custom gitstatusd with SHA-256 support.
+if [[ -x "$HOME/.local/bin/gitstatusd" ]]; then
+  export GITSTATUS_DAEMON="$HOME/.local/bin/gitstatusd"
+fi
+
 # Disable automatic widget re-binding on each precmd. This can be set when
 # zsh-users/zsh-autosuggestions is the last module in your ~/.zimrc.
 ZSH_AUTOSUGGEST_MANUAL_REBIND=1
