@@ -93,6 +93,11 @@ SAVEHIST=10000
 # OS configuration
 source "${ZDOTDIR:-${HOME}}/.$(uname).zsh"
 
+# mise activate
+if (( $+commands[mise] )); then
+  eval "$(mise activate zsh)"
+fi
+
 # Aliases
 if (( ${+commands[nvim]} )) alias vim=nvim
 if (( ${+commands[eza]} )); then

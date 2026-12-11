@@ -1,2 +1,33 @@
 [tools]
+# JavaScript runtime
 node = "lts"
+
+# Build tools
+cmake = "latest"
+ninja = "latest"
+
+# Editors
+neovim = "latest"
+tree-sitter = "latest"
+
+# Git tools
+delta = "latest"
+gh = "latest"
+lazygit = "latest"
+
+# Terminal multiplexers
+herdr = "latest"
+tmux = "latest"
+
+# File management and shell utilities
+bat = "latest"
+eza = "latest"
+fastfetch = "latest"
+fd = "latest"
+fzf = "latest"
+jq = "latest"
+ripgrep = "latest"
+television = "latest"
+tlrc = "latest"
+yazi = "latest"
+zoxide = "latest"
