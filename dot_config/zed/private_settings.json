@@ -1,0 +1,49 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "theme": "One Dark",
+  "icon_theme": "Colored Zed Icons Theme Dark",
+  "cli_default_open_behavior": "existing_window",
+  "buffer_font_family": "AnnotationM Nerd Font",
+  "buffer_font_size": 22,
+  "cursor_animation": {
+    "enabled": true,
+  },
+  "colorize_brackets": true,
+
+  "terminal": {
+    "blinking": "on",
+    "copy_on_select": true,
+  },
+
+  "auto_install_extensions": {
+    "colored-zed-icons-theme": true,
+    "dockerfile": true,
+    "html": true,
+    "lua": true,
+    "make": true,
+    "toml": true
+  },
+
+  "languages": {
+    "Python": {
+      "language_servers": ["ty", "ruff"],
+      "format_on_save": "on",
+      "formatter": {
+        "language_server": {
+          "name": "ruff"
+        }
+      },
+      "code_actions_on_format": {
+        "source.fixAll.ruff": true,
+        "source.organizeImports.ruff": true
+      }
+    }
+  }
+}

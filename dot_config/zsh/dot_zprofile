@@ -1,0 +1,12 @@
+# Initialize Homebrew
+if [[ -x /opt/homebrew/bin/brew ]]; then
+  eval "$(/opt/homebrew/bin/brew shellenv)"
+fi
+
+# Keep user executables ahead of system executables
+path=("$HOME/.local/bin" $path)
+
+# mise activate shims
+if (( $+commands[mise] )); then
+  eval "$(mise activate zsh --shims)"
+fi
