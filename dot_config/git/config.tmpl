@@ -1,17 +1,33 @@
 [user]
 	name = {{ .name | quote }}
 	email = {{ .email | quote }}
+[alias]
+	co = checkout
+	br = branch
+	ci = commit
+	st = status
 [init]
 	defaultBranch = main
 [core]
 	editor = nvim
-	pager = delta
 [pull]
-	rebase = false
+	rebase = true
 [push]
 	autoSetupRemote = true
+[diff]
+	algorithm = histogram
+	colorMoved = dimmed-zebra
+	colorMovedWS = allow-indentation-change
+	mnemonicPrefix = true
+[commit]
+	verbose = true
 [color]
 	ui = auto
+[column]
+	ui = auto
+[rerere]
+	enable = true
+	autoupdate = true
 [http]
 	postBuffer = 157286400
 [hook "remove-ai-attribution"]
