@@ -1,8 +1,11 @@
+# Font
 theme = Catppuccin Frappe
 font-family = AnnotationM Nerd Font
 font-feature = +calt, +liga, +ss01
 font-size = 20
 font-style = Bold
+
+# Window
 window-height = 24
 window-width = 80
 window-padding-x = 10
@@ -12,8 +15,11 @@ window-colorspace = display-p3
 confirm-close-surface = false
 background-opacity = 0.9
 macos-titlebar-proxy-icon = hidden
-gtk-titlebar = false
-auto-update = download
+
+# Cursor
 cursor-style-blink = true
+
+# Ghostty
 shell-integration-features = ssh-env,ssh-terminfo
+auto-update = download
 config-file = ?config.linux

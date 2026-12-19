@@ -1,15 +1,22 @@
 onboarding = false
 
-[ui.toast]
-delivery = "terminal"
+[theme]
+name = "catppuccin"
+auto_switch = false
+
+[theme.custom]
+panel_bg = "reset"
 
 [ui]
 status_indicators = "symbols"
 agent_panel_sort = "priority"
+pane_gaps = false
+pane_outer_borders = false
+confirm_close = false
+prompt_new_tab_name = false
 
-[theme]
-name = "catppuccin"
-auto_switch = false
+[ui.toast]
+delivery = "terminal"
 
 [experimental]
 reveal_hidden_cursor_for_cjk_ime = true

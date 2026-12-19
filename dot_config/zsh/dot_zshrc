@@ -40,7 +40,21 @@ ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets)
 # -----------
 
 export LANG=${LANG:-en_US.UTF-8}
-path=("$HOME/.cargo/bin" "$HOME/.local/bin" $path)
+
+# Default editor
+export EDITOR=nvim
+export VISUAL="$EDITOR"
+
+# OS configuration
+source "${ZDOTDIR:-$HOME}/.$(uname).zsh"
+
+# PATH
+path=(
+  "${MISE_DATA_DIR:-${XDG_DATA_HOME:-$HOME/.local/share}/mise}/shims"
+  "$HOME/.cargo/bin"
+  "$HOME/.local/bin"
+  $path
+)
 
 # Completion
 fpath=("${XDG_DATA_HOME:-$HOME/.local/share}/zsh/site-functions" $fpath)
@@ -94,9 +108,6 @@ unset key
 HISTFILE="${${XDG_STATE_HOME:+$XDG_STATE_HOME/zsh/history}:-${ZDOTDIR:-$HOME}/.zsh_history}"
 HISTSIZE=50000
 SAVEHIST=10000
-
-# OS configuration
-source "${ZDOTDIR:-${HOME}}/.$(uname).zsh"
 
 # mise activate
 # if (( $+commands[mise] )); then
