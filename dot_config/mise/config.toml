@@ -1,0 +1,15 @@
+[tools]
+# JavaScript runtime
+node = "lts"
+
+# Editors
+neovim = "latest"
+tree-sitter = "latest"
+
+# Terminal multiplexers
+herdr = "latest"
+tmux = "latest"
+
+# File management and shell utilities
+television = "latest"
+tlrc = "latest"

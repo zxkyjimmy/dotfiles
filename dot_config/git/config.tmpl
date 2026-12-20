@@ -1,0 +1,44 @@
+[user]
+	name = {{ .name | quote }}
+	email = {{ .email | quote }}
+[alias]
+	co = checkout
+	br = branch
+	ci = commit
+	st = status
+[init]
+	defaultBranch = main
+[core]
+	editor = nvim
+[pull]
+	rebase = true
+[push]
+	autoSetupRemote = true
+[diff]
+	algorithm = histogram
+	colorMoved = dimmed-zebra
+	colorMovedWS = allow-indentation-change
+	mnemonicPrefix = true
+[commit]
+	verbose = true
+[color]
+	ui = auto
+[column]
+	ui = auto
+[branch]
+	sort = -committerdate
+[tag]
+	sort = -version:refname
+[rerere]
+	enable = true
+	autoupdate = true
+[http]
+	postBuffer = 157286400
+[hook "remove-ai-attribution"]
+	event = prepare-commit-msg
+	command = ~/.config/git/hooks/remove-ai-attribution
+[include]
+	path = ~/.config/git/config.delta
+{{- if eq .chezmoi.os "linux" }}
+	path = ~/.config/git/config.linux
+{{- end }}

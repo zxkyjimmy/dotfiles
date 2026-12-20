@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+sed -E -i.bak \
+  -e '/^[Cc]o-[Aa]uthored-[Bb]y:.*<noreply@anthropic\.com>[[:space:]]*$/d' \
+  -e '/^[Cc]o-[Aa]uthored-[Bb]y:.*<codex@openai\.com>[[:space:]]*$/d' \
+  -e '/^[Cc]o-[Aa]uthored-[Bb]y:.*<copilot@github\.com>[[:space:]]*$/d' \
+  -e '/^Claude-Session:/d' \
+  -e '/^🤖 Generated with Claude Code/d' \
+  "$1"
+
+rm -f "$1.bak"
